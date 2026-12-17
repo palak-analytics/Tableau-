@@ -4,3 +4,12 @@ Tableau is a tool that are used for visualization . In tableau, you can transfor
 ~ The analysis shows that the Beauty group dominates in terms of quantity sold, followed by Nykaa and Perfumes. This indicates that Beauty products are the most popular category among customers. Businesses can use these insights to improve inventory planning, focus on high-performing product groups, and develop marketing strategies to increase sales in lower-performing categories.
 Tool Used: Tableau Public
 ~ Profit by Region Manager - This Tableau visualization analyzes profit performance across four regions: Central, East, South, and West. It uses a line chart to compare regional profitability and identify differences in profit contribution.
+~ Discount by Category – This Tableau visualization represents the distribution of total discounts across three product categories: Furniture, Office Supplies, and Technology.
+Key Insights:
+- Office Supplies: Contributes the highest share of total discounts at 60.32%.
+- Furniture: Accounts for 24.30% of the total discounts.
+- Technology: Represents the lowest share at 15.37%.
+Analysis:
+- Office Supplies receives the largest proportion of discounts compared to other categories.
+- Furniture contributes approximately one-fourth of the total discounts.
+- Technology has the smallest discount share.
